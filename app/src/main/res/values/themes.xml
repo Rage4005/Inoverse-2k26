@@ -1,0 +1,7 @@
+<resources>
+
+    <style name="Theme.EmergencySOS" parent="Theme.Material3.DayNight.NoActionBar">
+        <!-- App theme -->
+    </style>
+
+</resources>
